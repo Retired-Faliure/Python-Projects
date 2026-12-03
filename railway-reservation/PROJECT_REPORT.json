@@ -1,0 +1,12 @@
+{
+  "title": "Railway Reservation System",
+  "features": [
+    "User registration and login with salted PBKDF2 password hashes",
+    "Train/model browsing",
+    "Transactional passenger booking and availability updates",
+    "User-scoped booking history and cancellation",
+    "Admin model management"
+  ],
+  "database": "railways_full",
+  "author": "Project maintainer"
+}
